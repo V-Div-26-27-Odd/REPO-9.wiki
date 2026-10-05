@@ -1,5 +1,5 @@
-# University Project: 3D Reconstruction via Photogrammetry
-Welcome to the official project wiki. This page outlines the core architecture, implementation details, and replication workflow for our university photogrammetry pipeline.
+# 3D Reconstruction via Photogrammetry
+Welcome to the official project page. This page outlines the core architecture, implementation details, and replication workflow for our university photogrammetry pipeline.
 
 ## 📌 Project Overview
 This project focuses on converting high-resolution 2D photographic datasets into high-fidelity, textured 3D digital models. By leveraging SfM (Structure-from-Motion) and MVS (Multi-View Stereopsis) pipelines, the project automates feature extraction, camera metric estimation, and spatial meshing.
@@ -65,10 +65,7 @@ Our pipeline achieved sub-millimeter projection alignment error profiles during 
 ---
 
 ## 👥 Contributors & Academic Credits
-This repository houses the final practical laboratory thesis submission for the module **[Insert Course Title/Code]** at **[Insert University Name]**.
-* **Student Name / GitHub Handle** - Lead Pipeline Developer
-* **Collaborator Name / GitHub Handle** - Geometry & Mesh Optimization
-
+This repository houses the final practical laboratory thesis submission for the module **[Engineering exploration/25ECRF101]** at **[KLE Tech University Vidyanagar Hubli]**.
 ---
 
 *For detailed API documentation on individual submodules, please navigate to the sidebar menu pages.*
