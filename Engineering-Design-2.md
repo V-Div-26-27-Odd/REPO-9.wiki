@@ -29,3 +29,5 @@ Welcome to the feature and technical breakdown of our 3D scanning and modeling e
 **Our ecosystem bridges user-centric design with high-performance engineering to deliver a streamlined photogrammetry and 3D modeling workflow. By transforming rapid, high-resolution 2D photographs and automated 360-degree scans into accurate digital replicas, the system solves complex architectural challenges effortlessly. Advanced computer vision handles feature detection, dense matching, and precise spatial calculations behind the scenes. This complex pipeline abstracts technical hurdles away from the user, offering real-time audio updates, customizable model refinement, and universal asset export tools. Ultimately, this system creates an efficient, hands-free, and production-ready workspace optimized for surveying small scale objects or expansive macro environments.**
 
 <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/82484ea3-a9dd-40de-a7f8-7f8b2f3c91a4" />
+
+<img width="1353" height="504" alt="image" src="https://github.com/user-attachments/assets/d78cb7d3-7c59-4f46-af55-8237fcfa0769" />
