@@ -1,9 +1,5 @@
 
-🚀 Comprehensive System Capabilities Matrix (Team 09)
-
-Welcome to the feature and technical breakdown of our 3D scanning and modeling ecosystem. This matrix highlights our project goals, bridging the gap between intuitive User Needs and robust Designer/Engineering Specifications.
-
-# 🚀 Activity 1: Comprehensive System Capabilities Matrix (Team 09)
+# 🚀 Comprehensive System Capabilities Matrix (Team 09)
 
 Welcome to the feature and technical breakdown of our 3D scanning and modeling ecosystem. This matrix highlights our project goals, bridging the gap between intuitive **User Needs** and robust **Designer/Engineering Specifications**.
 
