@@ -7,12 +7,6 @@ Project Overview
 
 • Target Environment: Controlled Laboratory / Desktop Operation
 
-Problem Definition
-• Version 1:PROBLEM DEFINATION version-1: To design a photogrammetry system that capture's images and converts them into accurate 3D model while ensuring the generated models and data remain secure and confidential through passwords protection, access control and secure storage
-
-• Version 2:PROBLEM DEFINATION version-2: To design a photogrammetry system that generates 3D model with approximately 95% accuracy and allows the generated 3D models to be edited using suitable 3D/CAD software
-
-• Version 3:PROBLEM DEFINATION version-3: To design a photogrammetry system that converts photographs into a 3D model within a few minutes while maintaining a minimum camera to object distance of 50cm and avoiding transparent objects for proper results
 
 🎯 Objectives
 
