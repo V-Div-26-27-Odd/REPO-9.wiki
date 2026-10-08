@@ -30,3 +30,25 @@ Below is the generated blueprint visualization mapping out all the core sub-func
 <img width="1271" height="592" alt="image" src="https://github.com/user-attachments/assets/82e78449-3345-45ed-bd1b-6386f3a2f2ec" />
 
 
+
+# 🛠️ System Morphological Analysis & Concept Design Matrix
+
+This architecture layout defines our sub-functional design space. By mapping primary system engineering requirements against four distinct conceptual pathways, we establish a robust framework for prototyping our 3D scanning platform.
+
+## 📊 Concept Generation & Selection Matrix
+
+| SN | ⚙️ Sub-functions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **1** | **Capturing images** | 📷 Fixed Camera | 🔄 Rotating camera | 🎛️ Multiple Camera | 📷 Fixed Camera |
+| **2** | **Rotate object** | 🦾 Servo controlled base | ⚙️ Manual rotation | 🎚️ Servo controlled motor | ⚙️ Manual Rotation |
+| **3** | **Provide lighting** | 💡 LED light | ⭕ Ring light | 🔦 Adjustable lamp | 🔦 Adjustable Lamp |
+| **4** | **Convert images to 3D model** | 🖥️ Photogrammetry Software | 🤖 AI based Software | 📐 3D reconstruction software | 🖥️ Photogrammetry software |
+| **5** | **Indicate completion** | 🔊 Alert Sound | 🚨 Light Blinking | 📊 Display calibrations | 🔊 Alert sound |
+| **6** | **Store images / data** | 💾 SD CARD | ☁️ Cloud storage | 💻 computer storage | ☁️ cloud Software |
+| **7** | **EDIT 3D model** | 🎨 3D modelling Software | 📐 CAD software | 🛠️ Editing Software | 📐 CAD software |
+
+---
+
+## 🎯 The Crux
+
+**This morphological framework details the structural requirements needed to build our engineering prototype across four distinct design concepts. Visual collection balances localized fixed optics against multi-camera setups or complex rotating frames. Physical handling relies on passive user-driven platforms or indexable, servo-controlled mechanical motors synchronized under diverse ring, panel, or articulated spotlight illumination configurations. The data layer balances local software computation against advanced neural AI processing nodes, backing up files into local disks or automated cloud directories. Finished with customized CAD or mesh software modules and real-time audio, visual, or screen alerts, the engine guarantees an efficient, modular development roadmap.** 
