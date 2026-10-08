@@ -31,3 +31,23 @@ Below is the generated blueprint visualization mapping out all the core sub-func
 
 <img width="1000" height="128" alt="image" src="https://github.com/user-attachments/assets/172e0ef7-2ff9-43f6-aeba-6ee04f406b94" />
 
+# 🌿 Activity 2: Photogrammetry System Function Tree Breakdown
+
+This structural taxonomy maps our core system architecture down to its foundational actions. By systematically breaking down the **Main Function (Photogrammetry)** into specific engineering sub-functions, we establish a transparent operational map for software workflows and hardware integration.
+
+## 📊 System Functional Architecture Matrix
+
+| 📸 Image Capture Function | 🔄 Camera Position Function | 📦 Object Handling Function | 🖥️ Image Processing Function | 📐 3D Model Function | 💡 Lighting & Protection |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| • Capture photographs<br>• Multiple viewpoints<br>• Image sequencing<br>• Object coverage<br>• Store images<br>• Adjust camera angle | • Fix camera position<br>• Set camera distance<br>• Align camera<br>• Mark position<br>• Change viewing angle<br>• Maintain stability | • Rotate object<br>• Fix object position<br>• Support object<br>• Maintain orientation<br>• Mark object center<br>• Ensure stability | • Import images<br>• Align images<br>• Match features<br>• Generate points<br>• Remove errors<br>• Process photographs | • Generate 3D model<br>• Build surface mesh<br>• Add texture<br>• Measure dimensions<br>• Edit model<br>• Export model | • Provide illumination<br>• Reduce shadows<br>• Reduce reflection<br>• Control brightness<br>• Protect equipment<br>• Prevent dust/water |
+
+---
+
+## 🎯 The Crux
+
+**This operational function tree maps the architectural requirements for our photogrammetry engine into six key hardware and software pillars. Visual collection relies on sequenced multi-viewpoint image capture paired with stable, adjustable camera spatial tracking arrays. Physical object manipulation ensures precise rotational control, centralized alignment, and constant stability during active scanning passes. Behind the scenes, the data processing pipeline ingests raw photographs, matches features, removes noise errors, and builds textured surface meshes ready for dimensional measurement and standard file export. Protected by adaptive, shadow-reducing lighting matrices and weatherproofing, the system offers an integrated, production-ready modeling workflow.** 
+
+
+🖼️ Integrated Functional System Render
+
+The image below brings this entire hierarchical function tree to life, illustrating the physical hardware and visual processing blocks operating in perfect unison. It highlights the optical capture tracking, mechanical object stabilizer, compute engine processing point clouds, and the multi-point protective lighting rig:
