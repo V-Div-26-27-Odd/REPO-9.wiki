@@ -28,5 +28,3 @@ Below is the generated blueprint visualization mapping out all the core sub-func
 
 <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/46a96dfe-4814-4940-9fc8-a1315b2c74a0" />
 <img width="1271" height="592" alt="image" src="https://github.com/user-attachments/assets/82e78449-3345-45ed-bd1b-6386f3a2f2ec" />
-
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/0ddb0f89-1239-4ac9-8abd-eeae8f765c0d" />
