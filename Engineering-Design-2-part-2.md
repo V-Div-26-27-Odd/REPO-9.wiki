@@ -51,3 +51,5 @@ This structural taxonomy maps our core system architecture down to its foundatio
 🖼️ Integrated Functional System Render
 
 The image below brings this entire hierarchical function tree to life, illustrating the physical hardware and visual processing blocks operating in perfect unison. It highlights the optical capture tracking, mechanical object stabilizer, compute engine processing point clouds, and the multi-point protective lighting rig:
+
+<img width="1311" height="444" alt="image" src="https://github.com/user-attachments/assets/bae5ecb9-3cec-4da9-b3d0-88676bea1d6a" />
