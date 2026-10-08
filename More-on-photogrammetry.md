@@ -1,23 +1,17 @@
 Types of Photogrammetry
+
 Aerial photogrammetry is process of utilizing aircrafts to produce aerial photography that can be turned into a 3D model or mapped digitally. Now, it is possible to do the same work with a drone.
 
 
-Image credit: Forestrypedia
 
 Terrestrial (Close-range) photogrammetry is when images are captured using a handheld camera or with a camera mounted to a tripod. The output of this method is not to create topographic maps, but rather to make 3D models of a smaller object.
 
 
-Image credit: TLT Photography
-
 Stereo Photogrammetry is a process that involves the estimation of 3D coordinates of points on an object by considering the measurements made of two or more images taken from different positions. The sensor looks at angles that are horizontal or oblique to collect accurate, detailed information for primarily engineering purposes, such as mapping the infrastructure of bridges, buildings, and dams.
-
-
-Image credit: Stereo Photogrammetry Capture. HELImetrex
 
 
 
 Photogrammetry Tools, Libraries, and Frameworks
-Back to the Top
 
 Autodesk® ReCap™ is a software tool that converts reality captured from laser scans or photos into a 3D model or 2D drawing that's ready to be used in your design built for UAV and drone processes.
 
