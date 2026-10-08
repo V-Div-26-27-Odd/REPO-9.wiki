@@ -1,21 +1,21 @@
-# 🛠️ System Morphological Analysis & Concept Design Matrix
+# 📊 Concept Selection & Evaluation Matrix (Team 09)
 
-This architecture layout defines our project's engineering design space. By mapping primary system subfunctions against four distinct conceptual pathways, we establish a structured, flexible framework for prototyping our 3D scanning and reconstruction platform.
+Welcome to our project's decision-making repository. This evaluation engine scores our four primary morphological configurations against baseline engineering constraints, identifying the winning architecture for our 3D scanning platform.
 
-## 📊 Concept Generation & Selection Matrix
+## 🎯 Scoring Metrics & Weighted Evaluation
 
-| Serial No. | ⚙️ Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
-| :---: | :--- | :--- | :--- | :--- | :--- |
-| **1** | **Capturing images** | 📷 Fixed Camera | 🔄 Rotating camera | 🎛️ Multiple Camera | 📷 Fixed Camera |
-| **2** | **Rotate object** | 🦾 Servo controlled base | ⚙️ Manual rotation | 🎚️ Servo controlled motor | ⚙️ Manual Rotation |
-| **3** | **Provide lighting** | 💡 LED light | ⭕ Ring light | 🔦 Adjustable lamp | 🔦 Adjustable Lamp |
-| **4** | **Convert images to 3D model** | 🖥️ Photogrammetry Software | 🤖 AI based Software | 📐 3D reconstruction software | 🖥️ Photogrammetry software |
-| **5** | **Indicate completion** | 🔊 Alert Sound | 🚨 Light Blinking | 📊 Display calibrations | 🔊 Alert sound |
-| **6** | **Store images /data** | 💾 SD CARD | ☁️ Cloud storage | 💻 computer storage | ☁️ cloud Software |
-| **7** | **EDIT 3D model** | 🎨 3D modelling Software | 📐 CAD software | 🛠️ Editing Software | 📐 CAD software |
+| Criteria / Constraints | Weight | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **💡 Simplicity of Design** | 0.20 | ⭐⭐⭐⭐ (4) | ⭐⭐⭐ (3) | ⭐⭐ (2) | ⭐⭐⭐⭐⭐ (5) |
+| **🛠️ Ease of Fabrication** | 0.15 | ⭐⭐⭐⭐ (4) | ⭐⭐⭐ (3) | ⭐ (1) | ⭐⭐⭐⭐⭐ (5) |
+| **💰 Cost-Effectiveness** | 0.25 | ⭐⭐⭐ (3) | ⭐⭐⭐⭐ (4) | ⭐ (1) | ⭐⭐⭐⭐ (4) |
+| **⚡ Processing Speed** | 0.20 | ⭐⭐⭐ (3) | ⭐⭐⭐⭐ (4) | ⭐⭐⭐⭐⭐ (5) | ⭐⭐⭐ (3) |
+| **🎯 Accuracy & Precision** | 0.20 | ⭐⭐⭐⭐ (4) | ⭐⭐⭐ (3) | ⭐⭐⭐⭐⭐ (5) | ⭐⭐⭐ (3) |
+| **📊 TOTAL WEIGHTED SCORE** | **1.00** | **3.65** | **3.45** | **3.05** | **3.90** |
+| **🏆 RANKING POSITION** | — | **2nd Place** | **3rd Place** | **4th Place** | **🏆 1st Place** |
 
 ---
 
 ## 🎯 The Crux
 
-**This morphological framework outlines our product development paths across four functional design concepts. Visual collection balances localized fixed optics against multi-camera setups or complex rotating tracking setups. Physical orientation relies on mechanical, servo-controlled motor platforms or passive manual tables synced under varied ring, panel, or articulated lamp lighting matrices. The software processing engine balances local photogrammetry and reconstruction packages with cutting-edge cloud neural networks, routing project file structures directly to integrated physical SD cards, local arrays, or online storage tiers. Rounded out with parametric CAD modification tools and instant alert sequences, this matrix optimizes our prototype selection workspace.**
+**This evaluation matrix provides a quantitative decision framework to rank our four system architecture concepts against critical engineering constraints. By weighing mechanical design simplicity, production complexity, hardware budgets, computation workflows, and mathematical precision, the model eliminates guesswork from prototype selection. Concept 3 excels in pure tracking accuracy and high-speed multi-camera pipelines but suffers from high cost and complex fabrication metrics. Conversely, Concept 4 emerges as our optimized path forward. It leverages streamlined fixed optics, manual orientation setups, and unified CAD editing software to achieve the highest combined efficiency, making it the most viable baseline design.**
