@@ -52,3 +52,5 @@ This architecture layout defines our sub-functional design space. By mapping pri
 ## 🎯 The Crux
 
 **This morphological framework details the structural requirements needed to build our engineering prototype across four distinct design concepts. Visual collection balances localized fixed optics against multi-camera setups or complex rotating frames. Physical handling relies on passive user-driven platforms or indexable, servo-controlled mechanical motors synchronized under diverse ring, panel, or articulated spotlight illumination configurations. The data layer balances local software computation against advanced neural AI processing nodes, backing up files into local disks or automated cloud directories. Finished with customized CAD or mesh software modules and real-time audio, visual, or screen alerts, the engine guarantees an efficient, modular development roadmap.** 
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/0ddb0f89-1239-4ac9-8abd-eeae8f765c0d" />
+<img width="1227" height="591" alt="image" src="https://github.com/user-attachments/assets/f967cbfc-12c9-471d-bbfe-3c9f894fd693" />
