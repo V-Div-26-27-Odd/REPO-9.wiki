@@ -69,3 +69,5 @@ We documented the qualitative rationale behind each score to justify architectur
 
 *   **👑 Design 1 (Baseline Anchor)** • Establishes our fixed reference benchmark across all operational vectors.
 *   **💡 Iterative Upgrades (Designs 2–4)** • Integrating targeted enhancements like automated cloud pipelines, AI software processing, and multi-camera arrays to optimize precision.
+<img width="1600" height="521" alt="image" src="https://github.com/user-attachments/assets/82c067d6-ccaf-4092-a76a-2dfeea49799c" />
+
