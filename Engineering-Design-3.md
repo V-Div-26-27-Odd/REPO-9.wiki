@@ -32,3 +32,27 @@ Our photogrammetry framework optimizes five engineering pillars, explicitly bala
 
 ⚡Field Ergonomics [Weight: 7/5] • Coupling a highly intuitive software workflow with a lightweight, ultra-portable hardware footprint.
 <img width="1000" height="516" alt="image" src="https://github.com/user-attachments/assets/07c176c7-4454-46f4-801c-593f6c75b918" />
+
+### 📊 Design Alternative Evaluation Matrix (Pugh Chart)
+
+We executed a formal Pugh Matrix trade-off study to benchmark our four design alternatives against our baseline datum. 
+
+| Design Objectives | Weights | Design 1 (DATUM) | Design 2 | Design 3 | Design 4 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Safety** | 9 | D | + | + | - |
+| **Ease of Use** | 7 | D | - | + | - |
+| **Portability** | 5 | D | + | - | + |
+| **Image Triangulation** | 9 | D | + | + | D |
+| **Orthomosaics** | 9 | D | + | - | + |
+| **Score (+)** | | | **26** | **22** | **11** |
+| **Score (-)** | | | **7** | **11** | **16** |
+| **Total** | | | 🥇 **19** | 🥈 **11** | ❌ **-5** |
+
+*   **🥇 Design 2 (Front-Runner) [Score: +19]** • The clear optimal choice. It massively elevates core mapping data precision and safety, easily eclipsing its minor trade-off in ease of use.
+*   **🥈 Design 3 (Balanced Competitor) [Score: +11]** • A solid runner-up that delivers exceptional interface ergonomics and tracking accuracy, but struggles significantly with field portability constraints.
+*   **❌ Design 4 (Sub-Baseline) [Score: -5]** • Fails to meet basic operational standards. Heavy performance penalties in user experience and safety eliminate it from our production roadmap.
+
+• 👑 Design 1 (Primary Benchmark) • Serving as our highest priority operational anchor and the control standard that all architectural iterations must respect.
+• ⚡ Design 2 & 3 (Averaged Iterations) • Exploring calculated trade-offs in deployment workflows, mapping accuracy, and processing efficiency relative to our core baseline.
+• ❌ Design 4 (Deficit Concept) • Dropping below acceptable system thresholds due to severe performance penalties in safety features and hardware usability.
+<img width="1000" height="283" alt="image" src="https://github.com/user-attachments/assets/30b6b92e-1115-4b27-aceb-8cd95eccf789" />
