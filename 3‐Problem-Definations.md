@@ -5,7 +5,7 @@ To design a photogrammetry system that captures images and converts them into ac
 
 Version 2
 
-To design a photogrammetry system that generates 3D models with approximately 95% accuracy while ensuring the models can be edited using suitable 3D/CAD software and the data remains secure and confidential through password protection, access control and secure storage.
+To design a photogrammetry system that generates 3D models while ensuring the models can be edited using suitable 3D/CAD software and the data remains secure and confidential through password protection, access control and secure storage.
 
 
 Version 3 
@@ -22,7 +22,7 @@ This problem definition focuses purely on the core objective of the project. It 
 
 Version 2
 
-This version combines the main objective with important constraints. The system must still generate 3D models from photographs, but it is now required to reach approximately 95% accuracy. In addition, the resulting models must be editable in common 3D or CAD software, allowing users to modify them after creation. At the same time, all models and related data must remain secure and confidential through password protection, controlled access, and safe storage methods. Thus, Version 2 balances the primary goal of accurate 3D reconstruction with practical usability and data-protection requirements.
+This version combines the main objective with important constraints. The system must still generate 3D models from photographs. In addition, the resulting models must be editable in common 3D or CAD software, allowing users to modify them after creation. At the same time, all models and related data must remain secure and confidential through password protection, controlled access, and safe storage methods. Thus, Version 2 balances the primary goal of accurate 3D reconstruction with practical usability and data-protection requirements.
 
 
 Version 3
