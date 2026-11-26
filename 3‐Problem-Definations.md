@@ -10,7 +10,7 @@ To design a photogrammetry system that generates 3D models with approximately 95
 
 Version 3 
 
-To design a photogrammetry system that converts photographs into a 3D model within a few minutes, maintains a minimum camera-to-object distance of 50 cm, avoids transparent objects for proper results, achieves approximately 95% accuracy, allows editing of the generated models in suitable 3D/CAD software, and keeps the models and data secure and confidential through password protection, access control and secure storage.
+To design a photogrammetry system that converts photographs into a 3D model within a few minutes, maintains a minimum camera-to-object distance of 50 cm, avoids transparent objects for proper results, allows editing of the generated models in suitable 3D/CAD software, and keeps the models and data secure and confidential through password protection, access control and secure storage.
 
 
 Meaning of each statement
